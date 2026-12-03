@@ -16,4 +16,7 @@ class Human:
     self.age = age
 areum = Human("아름", 25)
 print(areum.name, areum.age)
-#객체.멤버변수
+areum.who() #객체.멤버변수이름
+
+han = Human("한결", 42)
+print(han.name, han.age)
